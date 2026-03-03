@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nébula Music - Reproductor</title>
+    <link rel="stylesheet" href="./styles/styles.css">
+</head>
+
+<body class="player-container">
+
+    <nav class="main-nav" style="background: transparent; border: none;">
+        <a class="logo" href="index.html">
+            <img src="./imgs/nebula-03.png" alt="Nébula" onerror="this.src='./imgs/nebula-03.svg'">
+        </a>
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-icon">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+        <ul class="nav-links">
+            <li><a href="about.html">Nosotros</a></li>
+            <li><a href="comunidad.html">Comunidad</a></li>
+            <li><a href="iniciar-sesion.html">Iniciar Sesión</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <header class="playlist-header">
+            <div class="playlist-cover">
+                <span class="tag">VM</span>
+                <h2>Top 50</h2>
+                <small>GREECE</small>
+            </div>
+
+            <div class="playlist-info">
+                <p class="type">PLAYLIST</p>
+                <h1>Top Groups of 2020</h1>
+                <p class="desc">The Global Top Groups of 2020. Cover: <b>BTS</b></p>
+                <p class="stats"><b>Nébula Music</b> • 29,131 "me gusta" • 50 canciones, 3 hr 14 min</p>
+            </div>
+        </header>
+
+        <section class="player-controls">
+            <button class="btn-play">
+                <svg viewBox="0 0 24 24">
+                    <path d="M8 5v14l11-7z" />
+                </svg>
+            </button>
+
+            <button class="icon-btn">
+                <svg viewBox="0 0 24 24" style="width:24px;height:24px;">
+                    <path
+                        d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+                </svg>
+            </button>
+            <button class="icon-btn">
+                <svg viewBox="0 0 24 24" style="width:24px;height:24px;">
+                    <path
+                        d="M6 10c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm12 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm-6 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z" />
+                </svg>
+            </button>
+        </section>
+
+        <section class="tracklist">
+
+            <div class="track-row header">
+                <div class="track-col-num">#</div>
+                <div class="track-col-title"><span>TÍTULO</span></div>
+                <div class="track-col-album"><span>ÁLBUM</span></div>
+                <div class="track-col-date"><span>FECHA INCORPORACIÓN</span></div>
+                <div class="track-col-time">
+                    <svg viewBox="0 0 24 24" style="width:16px;height:16px;fill:currentColor;vertical-align:middle;">
+                        <path
+                            d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z" />
+                    </svg>
+                </div>
+            </div>
+
+            <div class="track-row">
+                <div class="track-col-num highlight-text" style="color:var(--highlight);">1</div>
+                <div class="track-col-title">
+                    <img src="https://i.scdn.co/image/ab67616d00001e02ef6ddab2b9fbd8ab32be5a07" alt="Dynamite">
+                    <div class="track-title-text">
+                        <span class="track-title-name highlight-text">Dynamite</span>
+                        <span class="track-title-artist">BTS</span>
+                    </div>
+                </div>
+                <div class="track-col-album">Dynamite (DayTime Version)</div>
+                <div class="track-col-date">1 dic 2020</div>
+                <div class="track-col-time">3:19</div>
+            </div>
+
+            <div class="track-row">
+                <div class="track-col-num">2</div>
+                <div class="track-col-title">
+                    <img src="https://i.scdn.co/image/ab67616d00001e02b77af5cb016ca528859942a6" alt="Memories">
+                    <div class="track-title-text">
+                        <span class="track-title-name">Memories</span>
+                        <span class="track-title-artist">Maroon 5</span>
+                    </div>
+                </div>
+                <div class="track-col-album">JORDI (Deluxe)</div>
+                <div class="track-col-date">1 dic 2020</div>
+                <div class="track-col-time">3:09</div>
+            </div>
+
+        </section>
+    </main>
+
+</body>
+
+</html>
